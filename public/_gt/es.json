@@ -1,0 +1,211 @@
+{
+  "1668a6cd99deb514": "Cartera de acciones | General Translation",
+  "84160c738db4946f": "Un rastreador de cartera de acciones que muestra la internacionalización de formatos numéricos, monetarios y de fecha con General Translation.",
+  "b545ad46438b6329": [
+    {
+      "c": "Ticker",
+      "i": 1,
+      "t": "th"
+    },
+    {
+      "c": "Nombre",
+      "i": 2,
+      "t": "th"
+    },
+    {
+      "c": "Acciones",
+      "i": 3,
+      "t": "th"
+    },
+    {
+      "c": "Costo Promedio",
+      "i": 4,
+      "t": "th"
+    },
+    {
+      "c": "Precio",
+      "i": 5,
+      "t": "th"
+    },
+    {
+      "c": "Capitalización de Mercado",
+      "i": 6,
+      "t": "th"
+    },
+    {
+      "c": "Ganancia / Pérdida",
+      "i": 7,
+      "t": "th"
+    },
+    {
+      "c": "Fecha de Operación",
+      "i": 8,
+      "t": "th"
+    }
+  ],
+  "c3c1b17a66726ddb": [
+    {
+      "c": [
+        {
+          "c": "Valor del portafolio",
+          "i": 2,
+          "t": "p"
+        },
+        {
+          "c": {
+            "i": 4,
+            "k": "_gt_cost_4",
+            "v": "c"
+          },
+          "i": 3,
+          "t": "p"
+        }
+      ],
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": "Costo base total",
+          "i": 6,
+          "t": "p"
+        },
+        {
+          "c": {
+            "i": 8,
+            "k": "_gt_cost_8",
+            "v": "c"
+          },
+          "i": 7,
+          "t": "p"
+        }
+      ],
+      "i": 5,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": "Ganancia / Pérdida total",
+          "i": 10,
+          "t": "p"
+        },
+        {
+          "c": [
+            {
+              "i": 12,
+              "k": "_gt_cost_12",
+              "v": "c"
+            },
+            {
+              "c": [
+                "(",
+                {
+                  "i": 14,
+                  "k": "_gt_n_14",
+                  "v": "n"
+                },
+                "%)"
+              ],
+              "i": 13,
+              "t": "span"
+            }
+          ],
+          "i": 11,
+          "t": "p"
+        }
+      ],
+      "i": 9,
+      "t": "div"
+    }
+  ],
+  "c78257f731625b47": "Esta es una aplicación de ejemplo creada con General Translation para demostrar el formato internacionalizado de números, monedas y fechas. Todos los datos son ficticios.",
+  "e03edbbc5dd8d17e": {
+    "c": [
+      {
+        "c": [
+          {
+            "c": "Precio",
+            "i": 3,
+            "t": "p"
+          },
+          {
+            "c": {
+              "i": 5,
+              "k": "_gt_cost_5",
+              "v": "c"
+            },
+            "i": 4,
+            "t": "p"
+          }
+        ],
+        "i": 2,
+        "t": "div"
+      },
+      {
+        "c": [
+          {
+            "c": "Ganancia / Pérdida",
+            "i": 7,
+            "t": "p"
+          },
+          {
+            "c": {
+              "i": 9,
+              "k": "_gt_cost_9",
+              "v": "c"
+            },
+            "i": 8,
+            "t": "p"
+          }
+        ],
+        "i": 6,
+        "t": "div"
+      },
+      {
+        "c": [
+          {
+            "c": "Acciones",
+            "i": 11,
+            "t": "p"
+          },
+          {
+            "c": {
+              "i": 13,
+              "k": "_gt_n_13",
+              "v": "n"
+            },
+            "i": 12,
+            "t": "p"
+          }
+        ],
+        "i": 10,
+        "t": "div"
+      },
+      {
+        "c": [
+          {
+            "c": "Fecha de operación",
+            "i": 15,
+            "t": "p"
+          },
+          {
+            "c": {
+              "i": 17,
+              "k": "_gt_date_17",
+              "v": "d"
+            },
+            "i": 16,
+            "t": "p"
+          }
+        ],
+        "i": 14,
+        "t": "div"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "febae25ebc4e2fe9": "Cartera de acciones"
+}
